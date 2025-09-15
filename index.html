@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Sunchips</title>
+  <link rel="shortcut icon" href="./image/favicon-32x32.png" type="image/x-icon">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+
+    @keyframes rotateOnce {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    body{
+      font-family: "Ubuntu", sans-serif;
+      
+}
+    .rotate-once {
+      animation: rotateOnce 0.7s linear 1;
+    }
+    .carousel-item {
+      transition: all 0.8s ease-in-out;
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+  </style>
+</head>
+<body class="overflow-x-hidden scroll-smooth bg-white">
+<nav class="bg-[#11568d] w-full flex justify-center">
+   <div class="h-[88px]  flex items-center justify-between">
+     <div class="h-full w-[150px] ">
+      <img class="ml-7 mt-2" src="./assets/logo.png" alt="">
+     </div>
+    <div class="h-full w-[710px] flex items-center text-white justify-between font-black text-[18px]">
+      <!-- Menu Items -->
+        <a href="#" class="hover:text-yellow-300">OUR STORY</a>
+        <a href="#" class="hover:text-yellow-300">PRODUCTS</a>
+        <a href="#" class="hover:text-yellow-300">RECIPES</a>
+        <a href="#" class="hover:text-yellow-300">WHERE TO BUY</a>
+        <a href="#" class="hover:text-yellow-300">PEPSICO TASTY REWARDS</a>
+      
+    </div>
+    <div class="flex space-x-4 h-full text-[26px] justify-center items-center text-white w-[250px] ">
+  <!-- Social Icons -->
+  <i class="fa-solid fa-magnifying-glass transition-transform duration-300 hover:scale-125 hover:text-yellow-400 cursor-pointer"></i>
+  <i class="fab fa-facebook transition-transform duration-300 hover:scale-125 hover:text-yellow-400 cursor-pointer"></i>
+  <i class="fab fa-instagram transition-transform duration-300 hover:scale-125 hover:text-yellow-400 cursor-pointer"></i>
+  <i class="fab fa-twitter transition-transform duration-300 hover:scale-125 hover:text-yellow-400 cursor-pointer"></i>
+  <i class="fab fa-tiktok transition-transform duration-300 hover:scale-125 hover:text-yellow-400 cursor-pointer"></i>
+</div>
+
+   </div>
+  </nav>
+
+  <div class="relative h-[79.3vh]">
+    <img class="absolute top-[-32px] z-[-1]" src="./assets/sunbelievably good 1920x715 (1).jpg" alt="">
+    <!-- <div class="w-full h-[130px] bg-[url('./image/wave.png')] absolute top-[437px] bg-repeat bg-top">
+        </div> -->
+    <div>
+      <img class="absolute top-[318px] h-[224px] w-[230px] left-[-73px]" src="./assets/chip3.png" alt="">
+      
+        <img class="absolute top-[249px] h-[224px] w-[230px] right-[-80px]" src="./assets/chip4.png" alt="">
+      
+    </div>
+  </div>
+  <div class="flex items-end mb-[140px] justify-center">
+     <div class="text-[42px] font-[900] text-[#11568d] ">SUNBELIEVABLY GOOD</div> <span class="text-[21.2px] font-[900] text-[#11568d]">TM</span>
+   
+  </div>
+  <!-- Carousel Container -->
+  <div class="relative w-full flex items-center justify-center">
+    <div class="relative w-full max-w-6[24px] mx-auto px-4">
+
+      <!-- Left Arrow -->
+      <button id="prevBtn" class="absolute left-4 top-1/2 transform -translate-y-1/2 z-20 bg-blue-600 hover:bg-blue-700 text-white p-3 rounded-full shadow-lg transition-all">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path>
+        </svg>
+      </button>
+
+      <!-- Right Arrow -->
+      <button id="nextBtn" class="absolute right-4 top-1/2 transform -translate-y-1/2 z-20 bg-blue-600 hover:bg-blue-700 text-white p-3 rounded-full shadow-lg transition-all">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+        </svg>
+      </button>
+
+      <!-- Carousel Items -->
+      <div class="relative h-[650px] w-full overflow-hidden">
+        
+        <!-- Item 0 -->
+        <div class="carousel-item" data-index="0">
+          <h3 class="text-[24px] text-center font-black  text-green-600 mb-4">SUNCHIPS® <br> FRENCH ONION</h3>
+          <div class="relative flex items-center justify-center">
+            <div class="absolute inset-0 flex items-center justify-center -z-10 opacity-0 redback">
+              <img src="./assets/greenback.png" class="w-[380px] h-[380px] object-contain" alt="">
+            </div>
+            <img src="./assets/Sun Chips French Onion_0.png" class="w-[340px] h-[440px] object-contain">
+          </div>
+            <!-- Button Added -->
+  <button class="mt-4 px-6 py-2 border-2 bg-[#11568d] rounded-full font-bold text-[16px] hover:bg-[#90ad42] text-white transition-all duration-300">
+    OUR PRODUCT
+  </button>
+        </div>
+
+        <!-- Item 1 -->
+        <div class="carousel-item" data-index="1">
+          <h3 class="text-[24px] text-center font-black  text-blue-800 mb-4">SUNCHIPS® <br> BLACK BEAN <br> SOUTHWESTERN QUESO</h3>
+          <div class="relative flex items-center justify-center">
+            <div class="absolute inset-0 flex items-center justify-center -z-10 opacity-0 redback">
+              <img src="./assets/2BLUEback_2_copia.png" class="w-[380px] h-[380px] object-contain" alt="">
+            </div>
+            <img src="./assets/Sunchips-BB-2024_0.png" class="w-[340px] h-[440px] object-contain">
+          </div>
+            <!-- Button Added -->
+  <button class="mt-4 px-6 py-2 border-2 bg-[#11568d] rounded-full font-bold text-[16px] hover:bg-[#12406d] text-white transition-all duration-300">
+    OUR PRODUCT
+  </button>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="carousel-item" data-index="2">
+          <h3 class="text-[24px] text-center font-black  text-blue-800 mb-4">SUNCHIPS® <br> BLACK BEAN SPICY <br> JALAPEÑO</h3>
+          <div class="relative flex items-center justify-center">
+            <div class="absolute inset-0 flex items-center justify-center -z-10 opacity-0 redback">
+              <img src="./assets/2BLUEback_2_copia.png" class="w-[380px] h-[380px] object-contain" alt="">
+            </div>
+            <img src="./assets/Sunchips BB-SJ 2024_0.png" class="w-[340px] h-[440px] object-contain">
+          </div>
+            <!-- Button Added -->
+  <button class="mt-4 px-6 py-2 border-2 bg-[#11568d] rounded-full font-bold text-[16px] hover:bg-[#103760] text-white transition-all duration-300">
+    OUR PRODUCT
+  </button>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="carousel-item" data-index="3">
+          <h3 class="text-[24px] text-center font-black  text-orange-600 mb-4">SUNCHIPS® <br> HARVEST <br> CHEDDAR</h3>
+          <div class="relative flex items-center justify-center">
+            <div class="absolute inset-0 flex items-center justify-center -z-10 opacity-0 redback">
+              <img src="./assets/orangeback.png" class="w-[380px] h-[380px] object-contain" alt="">
+            </div>
+            <img src="./assets/00028400147392_C1C1_1.png" class="w-[340px] h-[440px] object-contain">
+          </div>
+            <!-- Button Added -->
+  <button class="mt-4 px-6 py-2 border-2 bg-[#11568d] rounded-full font-bold text-[16px] hover:bg-[#e26f02] text-white transition-all duration-300">
+    OUR PRODUCT
+  </button>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="carousel-item" data-index="4">
+          <h3 class="text-[24px] text-center font-black  text-red-600 mb-4">SUNCHIPS® <br> GARDEN SALSA</h3>
+          <div class="relative flex items-center justify-center">
+            <div class="absolute inset-0 flex items-center justify-center -z-10 opacity-0 redback">
+              <img src="./assets/redback.png" class="w-[380px] h-[380px] object-contain" alt="">
+            </div>
+            <img src="./assets/Sun Chips_Sun Chips Garden Salsa_0.png" class="w-[340px] h-[440px] object-contain">
+          </div>
+            <!-- Button Added -->
+  <button class="mt-4 px-6 py-2 border-2 bg-[#11568d] rounded-full font-bold text-[16px] hover:bg-[#cb1e29] text-white transition-all duration-300">
+    OUR PRODUCT
+  </button>
+        </div>
+
+        <!-- Item 5 -->
+        <div class="carousel-item" data-index="5">
+          <h3 class="text-[24px] text-center font-black  text-yellow-600 mb-4">SUNCHIPS® <br> HONEY BBQ</h3>
+          <div class="relative flex items-center justify-center">
+            <div class="absolute inset-0 flex items-center justify-center -z-10 opacity-0 redback">
+              <img src="./assets/ROTATING BACKGROUND IMAGE red.png" class="w-[380px] h-[380px] object-contain" alt="">
+            </div>
+            <img src="./assets/Bag.png" class="w-[340px] h-[440px] object-contain">
+          </div>
+            <!-- Button Added -->
+  <button class="mt-4 px-6 py-2 border-2 bg-[#11568d] rounded-full font-bold text-[16px] hover:bg-[#800d19] text-white transition-all duration-300">
+    OUR PRODUCT
+  </button>
+        </div>
+
+        <!-- Item 6 -->
+        <div class="carousel-item" data-index="6">
+          <h3 class="text-[24px] text-center font-black  text-gray-700 mb-4">SUNCHIPS® <br> ORIGINAL</h3>
+          <div class="relative flex items-center justify-center">
+            <div class="absolute inset-0 flex items-center justify-center -z-10 opacity-0 redback">
+              <img src="./assets/bluecircle@2x.png" class="w-[380px] h-[380px] object-contain" alt="">
+            </div>
+            <img src="./assets/SunChips_Original.png" class="w-[340px] h-[440px] object-contain">
+          </div>
+            <!-- Button Added -->
+  <button class="mt-4 px-6 py-2 border-2 bg-[#11568d] rounded-full font-bold text-[16px] hover:bg-[#3d78b7] text-white transition-all duration-300">
+    OUR PRODUCT
+  </button>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <div class="flex py-6 justify-center">
+    <h1 class="text-[52px] font-[800] text-[#11568d]">Check us out</h1>
+  </div>
+
+  <div class="grid grid-cols-1 mt-8 sm:grid-cols-2 md:grid-cols-4 max-w-6xl mx-auto p-6">
+
+  <!-- Box 1 -->
+  <div class="relative group overflow-hidden h-[300px]">
+    <!-- Image -->
+    <img src="./assets/369698391.jpg" 
+         alt="SunChips" 
+         class="w-full h-full object-cover transition-opacity duration-500 group-hover:opacity-0">
+    <!-- Text -->
+    <div class="absolute inset-0 flex top-12 px-5 justify-center bg-white opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+      <p class="text-center text-[12.8px] font-[400]">
+sunchips <br>
+Can’t blame them for wanting a piece of this goodness 🤷 But remember, SunChips aren’t for seagulls!</p>
+    </div>
+  </div>
+
+  <!-- Box 2 -->
+  <div class="relative group overflow-hidden h-[300px]">
+    <img src="./assets/369562600.jpg" 
+         alt="SunChips" 
+         class="w-full h-full object-cover transition-opacity duration-500 group-hover:opacity-0">
+    <div class="absolute inset-0 flex top-12 px-5 justify-center bg-white opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+      <p class="text-center text-[12.8px] font-[400]">
+sunchips <br>
+Jk these would never last long enough to be an heirloom 😉</p>
+    </div>
+  </div>
+
+  <!-- Box 3 -->
+  <div class="relative group overflow-hidden h-[300px]">
+    <img src="./assets/368544068.jpg" 
+         alt="SunChips" 
+         class="w-full h-full object-cover transition-opacity duration-500 group-hover:opacity-0">
+    <div class="absolute inset-0 flex top-12 px-5 justify-center bg-white opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+      <p class="text-center text-[12.8px] font-[400]">
+sunchips <br>
+It’s an honor to finally be put in charge of the “egg” hunt this year 🤭</p>
+    </div>
+  </div>
+  <!-- Box 4 -->
+  <div class="relative group overflow-hidden h-[300px]">
+    <img src="./assets/368343536.jpg" 
+         alt="SunChips" 
+         class="w-full h-full object-cover transition-opacity duration-500 group-hover:opacity-0">
+    <div class="absolute inset-0 flex top-12 px-5 justify-center bg-white opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+      <p class="text-center text-[12.8px] font-[400]">
+sunchips <br>
+Oof, the first one could really use razzle dazzle —time to bring the party! Share with your favorite people to split the party size with ☀️</p>
+    </div>
+  </div>
+  <!-- Box 5 -->
+  <div class="relative group overflow-hidden h-[300px]">
+    <img src="./assets/368161759.jpg" 
+         alt="SunChips" 
+         class="w-full h-full object-cover transition-opacity duration-500 group-hover:opacity-0">
+    <div class="absolute inset-0 flex top-12 px-5 justify-center bg-white opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+      <p class="text-center text-[12.8px] font-[400]">
+sunchips <br>
+If this is you… you’re in luck 😏</p>
+    </div>
+  </div>
+  <!-- Box 6 -->
+  <div class="relative group overflow-hidden h-[300px]">
+    <img src="./assets/367534301.jpg" 
+         alt="SunChips" 
+         class="w-full h-full object-cover transition-opacity duration-500 group-hover:opacity-0">
+    <div class="absolute inset-0 flex top-12 px-5 justify-center bg-white opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+      <p class="text-center text-[12.8px] font-[400]">
+sunchips <br>
+The minis may be cute in size, but they're huge on flavor 🤲</p>
+    </div>
+  </div>
+  <!-- Box 7 -->
+  <div class="relative group overflow-hidden h-[300px]">
+    <img src="./assets/367447545.jpg" 
+         alt="SunChips" 
+         class="w-full h-full object-cover transition-opacity duration-500 group-hover:opacity-0">
+    <div class="absolute inset-0 flex top-12 px-5 justify-center bg-white opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+      <p class="text-center text-[12.8px] font-[400]">
+sunchips <br>
+(GIVEAWAY CLOSED)🚨Honey BBQ flavor is here to stay! <br>
+
+To celebrate: <br>
+✅ Like this post <br>
+✅ Follow SunChips <br>
+✅ Comment 🔥 and we may send you one charcoal-sized bag with ten 7oz bags of Honey BBQ flavored SunChips! <br>
+
+We will randomly select two (2) winners. *NO PURCHASE NECESSARY. Ends 04/02/25. Open to 50 U.S. & D.C. residents 18+ (19+ for AL/NE)
+</p>
+    </div>
+  </div>
+  <!-- Box 8 -->
+  <div class="relative group overflow-hidden h-[300px]">
+    <img src="./assets/366748945.jpg" 
+         alt="SunChips" 
+         class="w-full h-full object-cover transition-opacity duration-500 group-hover:opacity-0">
+    <div class="absolute inset-0 flex top-12 px-5 justify-center bg-white opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+      <p class="text-center text-[12.8px] font-[400]">
+sunchips <br>
+More hours of sunlight & more SunChips in the Party Size Bag? Let the parties begin! #DaylightSavings</p>
+    </div>
+  </div>
+
+</div>
+
+<section class="relative w-full mt-[100px] h-[650px] overflow-hidden-x">
+  <!-- Sky Background -->
+  <img src="./assets/Sky background 1920x400.jpg" alt="Sky Background" 
+       class="absolute inset-0 w-full h-full top-[-32] object-cover z-[-2]">
+ <div class="flex flex-col items-center justify-center">
+    <h3 class="text-[#11568d] absolute top-[-20px] text-[26px] font-[900] tracking-wide mb-4">
+      CHECK OUT OUR LATEST NEWS
+    </h3>
+    <div class="flex space-x-6 absolute top-[30px] text-[#11568d] text-[40px] ">
+      <a href="#"><i class="hover:text-yellow-400 transition-transform duration-300 hover:scale-125 fab fa-facebook"></i></a>
+      <a href="#"><i class="hover:text-yellow-400 transition-transform duration-300 hover:scale-125 fab fa-instagram"></i></a>
+      <a href="#"><i class="hover:text-yellow-400 transition-transform duration-300 hover:scale-125 fab fa-x-twitter"></i></a>
+      <a href="#"><i class="hover:text-yellow-400 transition-transform duration-300 hover:scale-125 fab fa-tiktok"></i></a>
+    </div>
+  </div>
+  <!-- Wave Shape -->
+  <div class="absolute w-full h-[270px] top-[-80px] bg-[url('./assets/wave-up.png')] bg-repeat bg-top z-[-1]"></div>
+
+  <!-- Chips Left -->
+  <img src="./assets/chip1.png" 
+       class="absolute top-[-80px] rotate- left-[200px] w-[175px] h-auto" 
+       alt="Chip Left">
+  <!-- Chips Left -->
+  <img src="./assets/chip3.png" 
+       class="absolute top-[490px] rotate- left-[150px] w-[270px] h-auto" 
+       alt="Chip Left">
+
+  <!-- Chips Right -->
+  <img src="./assets/chip4.png" 
+       class="absolute top-[-90px] right-[30px] w-[350px] h-auto" 
+       alt="Chip Right">
+
+  <!-- Content -->
+  <div class=" flex flex-col items-center justify-center h-full text-center px-4">
+    <h2 class="text-white absolute top-[264px] text-4xl md:text-6xl font-black mb-6">
+      WAVE HELLO TO WHOLE <br> GRAIN GOODNESS
+    </h2>
+    <button class="bg-[#11568d] absolute top-[490px] text-[14px] hover:text-[#11568d] hover:bg-yellow-400 text-white font-bold px-6 py-3 rounded-full shadow-lg transition-all duration-300">
+      SHOP THE STORE
+    </button>
+  </div>
+
+</section>
+
+<footer class="bg-[#11568d] text-white pt-6 pb-8">
+  <div class="flex flex-col items-center">
+    <!-- Logo -->
+    <img src="./assets/logo.png" alt="SunChips Logo" class="w-[100px] mb-6">
+
+    <!-- Main Links -->
+    <div class="flex flex-wrap justify-center space-x-8 font-[900] text-[17px] mb-6">
+      <a href="#" class="hover:text-yellow-400">OUR STORY</a>
+      <a href="#" class="hover:text-yellow-400">PRODUCTS</a>
+      <a href="#" class="hover:text-yellow-400">WHERE TO BUY</a>
+      <a href="#" class="hover:text-yellow-400">PEPSICO TASTY REWARDS</a>
+    </div>
+
+    <!-- Divider -->
+    <hr class="border-gray-400 w-3/4 mb-8">
+
+    <!-- Bottom Links -->
+    <div class="flex flex-wrap justify-center space-x-4 text-sm text-gray-200 mb-4">
+      <a href="#" class="px-5 hover:text-yellow-400">Contact Us</a>
+      <span>-</span>
+      <a href="#" class="px-5 hover:text-yellow-400">FAQs</a>
+      <span>-</span>
+      <a href="#" class="px-5 hover:text-yellow-400">Terms & Conditions</a>
+      <span>-</span>
+      <a href="#" class="px-5 text-center hover:text-yellow-400">Privacy Policy <br> Cookie  Preferences</a>
+      <span>-</span>
+      <a href="#" class="px-5 hover:text-yellow-400">Accessibility Statement</a>
+      <span>-</span>
+      <a href="#" class="px-5 hover:text-yellow-400">PepsiCo Foodservice</a>
+    </div>
+
+    <!-- Copyright -->
+    <p class="text-[14px] text-gray-300">
+      © 2025 Frito-Lay North America, Inc. a Division of PepsiCo
+    </p>
+  </div>
+</footer>
+
+
+  <!-- Script -->
+  <script>
+    let currentIndex = 0;
+    const totalItems = 7;
+    let autoSlideInterval;
+    const carouselItems = document.querySelectorAll('.carousel-item');
+    const prevBtn = document.getElementById('prevBtn');
+    const nextBtn = document.getElementById('nextBtn');
+
+    function updateCarousel() {
+      carouselItems.forEach((item, index) => {
+        const itemIndex = parseInt(item.dataset.index);
+        let position = itemIndex - currentIndex;
+
+        if (position > totalItems / 2) position -= totalItems;
+        if (position < -totalItems / 2) position += totalItems;
+
+        const redback = item.querySelector('.redback img');
+        const redbackWrapper = item.querySelector('.redback');
+
+        if (position === 0) {
+          // Center item
+          item.style.transform = 'translateX(0px) scale(1)';
+          item.style.opacity = '1';
+          item.style.zIndex = '10';
+
+          // Show and animate redback once
+          if (redbackWrapper) redbackWrapper.style.opacity = '1';
+          if (redback) {
+            redback.classList.remove('rotate-once');
+            void redback.offsetWidth; // restart animation
+            redback.classList.add('rotate-once');
+          }
+        } else if (position === -1) {
+          // Left item
+          item.style.transform = 'translateX(-300px) scale(0.8)';
+          item.style.opacity = '1';
+          item.style.zIndex = '5';
+          if (redbackWrapper) redbackWrapper.style.opacity = '0';
+        } else if (position === 1) {
+          // Right item
+          item.style.transform = 'translateX(300px) scale(0.8)';
+          item.style.opacity = '1';
+          item.style.zIndex = '5';
+          if (redbackWrapper) redbackWrapper.style.opacity = '0';
+        } else {
+          // Hidden items
+          item.style.opacity = '0';
+          item.style.zIndex = '0';
+          if (redbackWrapper) redbackWrapper.style.opacity = '0';
+          if (position < -1) {
+            item.style.transform = 'translateX(-800px) scale(0.5)';
+          } else {
+            item.style.transform = 'translateX(800px) scale(0.5)';
+          }
+        }
+      });
+    }
+
+    function nextSlide() {
+      currentIndex = (currentIndex + 1) % totalItems;
+      updateCarousel();
+    }
+
+    function prevSlide() {
+      currentIndex = (currentIndex - 1 + totalItems) % totalItems;
+      updateCarousel();
+    }
+
+    function startAutoSlide() {
+      autoSlideInterval = setInterval(nextSlide, 5000);
+    }
+
+    function stopAutoSlide() {
+      clearInterval(autoSlideInterval);
+    }
+
+    // Event listeners
+    nextBtn.addEventListener('click', () => {
+      stopAutoSlide();
+      nextSlide();
+      startAutoSlide();
+    });
+
+    prevBtn.addEventListener('click', () => {
+      stopAutoSlide();
+      prevSlide();
+      startAutoSlide();
+    });
+
+    // Initialize
+    updateCarousel();
+    startAutoSlide();
+  </script>
+</body>
+</html>
